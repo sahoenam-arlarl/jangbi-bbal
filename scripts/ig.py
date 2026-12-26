@@ -6,7 +6,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-USERNAME = ""  # 발행할 인스타그램 계정 이름(@ 없이, 소문자). 비어 있거나 다른 계정이면 발행하지 않는다
+USERNAME = "life_is_itembbal"  # 이 계정이 아니면 발행하지 않는다
 FB, IG = "https://graph.facebook.com/v26.0", "https://graph.instagram.com/v26.0"
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
 

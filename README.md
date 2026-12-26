@@ -1,4 +1,4 @@
-# 인생은장비빨
+# 인생은장비빨 (@life_is_itembbal)
 
 전자제품 소식과 리뷰를 카드로 정리해 인스타그램에 발행합니다. sportz-korea 저장소와 같은 방식입니다.
 
@@ -11,7 +11,7 @@
 
 ## 처음 한 번 설정
 1. 저장소는 Public이어야 합니다. 인스타그램이 이미지 주소를 직접 읽습니다.
-2. `scripts/ig.py`의 `USERNAME`에 발행할 계정 이름을 넣습니다. 비어 있으면 발행하지 않습니다.
+2. `scripts/ig.py`의 `USERNAME`이 발행할 계정 이름과 같은지 봅니다. 다르면 발행하지 않습니다.
 3. Settings > Secrets and variables > Actions에 `IG_ACCESS_TOKEN`을 넣습니다. 토큰은 60일 뒤 만료되므로 그 전에 바꿉니다.
 4. Actions > check-token > Run workflow로 연결을 확인합니다. 발행하지 않습니다.
 5. 텔레그램 알림을 받으려면 `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`를 넣습니다. 없으면 알림만 건너뜁니다.
