@@ -1,0 +1,17 @@
+{
+ "category": "삼성전자 소식",
+ "date": "12월 27일 일요일",
+ "topic": "삼성전자 사내 SW 인증시험 13년 만에 종료, 2027년 HBM 출하량 1위 전망",
+ "cards": [
+  {"type": "cover", "title": "코딩 시험 없애는\n삼성전자", "items": ["사내 SW 인증시험, 13년 만에 종료", "내년 HBM 출하량 1위 전망"],
+   "image": "photos/hq.jpg", "focus": "50% 30%", "credit": "Oskar Alexanderson 2009, CC BY-SA 2.0", "photo_page": "https://commons.wikimedia.org/wiki/File:Samsung_headquarters.jpg"},
+  {"type": "issue", "title": "코딩 시험 대신\nAI 활용 능력을 본다", "stat": {"value": "13년", "label": "2013년 도입, 이달까지만 운영"},
+   "points": ["기존 취득자의 월 20만~50만 원 수당은 유지", "최고 등급도 내년부터 상대평가 대상"],
+   "source": "머니투데이 보도", "image": "photos/code.jpg", "credit": "참고 이미지, Pexels", "photo_page": "https://www.pexels.com/photo/546819/"},
+  {"type": "issue", "title": "내년 HBM 1위,\n삼성으로 바뀔까", "table": [["출하량 점유율", "2026년", "2027년 전망"], ["삼성전자", "31%", "40%"], ["SK하이닉스", "46%", "37%"], ["마이크론", "22%", "23%"]],
+   "points": ["시장조사업체 추정치로, 확정된 결과가 아님"],
+   "source": "카운터포인트리서치, 아시아경제", "image": "photos/chip.jpg", "credit": "참고 이미지, Pexels", "photo_page": "https://www.pexels.com/photo/39808538/"}
+ ],
+ "caption": "삼성전자가 13년 이어 온 사내 코딩 시험을 없앱니다 💻\n\n1️⃣ 머니투데이 보도에 따르면 2013년에 도입한 사내 SW 역량 인증시험을 이달까지만 운영합니다. 앞으로는 AI 활용 능력을 중심으로 평가를 바꿀 계획입니다. 이미 딴 사람의 자격과 수당은 유지됩니다.\n2️⃣ 카운터포인트리서치는 2027년 HBM 출하량 점유율을 삼성전자 40%, SK하이닉스 37%로 내다봤습니다. 올해는 삼성전자 31%, SK하이닉스 46%입니다. HBM은 AI 반도체에 들어가는 고성능 메모리입니다.\n\n회사에서 코딩 시험과 AI 활용 능력 중 무엇을 봐야 할까요?\n\n출처: 머니투데이, 아시아경제, 뉴데일리\n사진: Oskar Alexanderson(CC BY-SA 2.0, 2009년 서초사옥), Pexels(참고 이미지)\n12월 27일 오전 8시 30분 기준. 투자 권유가 아닙니다.\n\n#삼성전자 #HBM #반도체 #AI #IT뉴스",
+ "sources": ["https://supple.kr/news/cmy505ren0emsz2y9fgsthriu", "https://view.asiae.co.kr/article/2026122417242402185", "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150312.html"]
+}
