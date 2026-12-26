@@ -1,0 +1,93 @@
+{
+ "category": "전자제품 소식",
+ "date": "12월 26일 토요일",
+ "topic": "CES 2027 미리보기: LG 그램 프로, 116형 마이크로 RGB TV, 1700니트 모니터, 삼성 AI 냉장고",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "CES 2027\n먼저 볼 신제품 4",
+   "items": [
+    "990g 16형 노트북, LG 그램 프로",
+    "네 가지 빛을 쓰는 116형 TV",
+    "1700니트 45형 게이밍 모니터",
+    "식재료를 알아보는 삼성 냉장고"
+   ],
+   "image": "photos/vegas.jpg",
+   "focus": "75% 50%",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/36015098/"
+  },
+  {
+   "type": "issue",
+   "title": "16형인데 990g\nLG 그램 프로 2027",
+   "stat": {
+    "value": "990g",
+    "label": "전작보다 200g 넘게 감량"
+   },
+   "points": [
+    "배터리 71.34Wh, 최대 26시간 사용 (제조사 기준)",
+    "16형과 14형, 1월 5일부터 국내 순차 출시"
+   ],
+   "source": "한국경제, 브릿지경제",
+   "image": "photos/laptop.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/16767779/"
+  },
+  {
+   "type": "issue",
+   "title": "청록빛을 더했다\nLG 116형 TV",
+   "stat": {
+    "value": "4색",
+    "label": "적·녹·청에 청록을 더한 광원"
+   },
+   "points": [
+    "이름은 쿼드 컬러 마이크로 RGB AI",
+    "색 표현력은 BT.2020 기준 130% 이상 (제조사 기준)"
+   ],
+   "source": "세계일보, 브릿지경제",
+   "image": "photos/tv.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/41491702/",
+   "focus": "80% 50%"
+  },
+  {
+   "type": "issue",
+   "title": "5K2K와 330Hz를 오가는\nLG 울트라기어 에보",
+   "stat": {
+    "value": "1700니트",
+    "label": "최대 밝기, 45형 OLED"
+   },
+   "points": [
+    "5K2K 165Hz와 WFHD 330Hz 중 선택",
+    "AI가 게임 화면을 읽고 공략을 안내"
+   ],
+   "source": "브릿지경제, 세계일보",
+   "image": "photos/monitor.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/4317157/"
+  },
+  {
+   "type": "issue",
+   "title": "넣고 꺼낸 식재료를\n기록하는 삼성 냉장고",
+   "stat": {
+    "value": "6.8형",
+    "label": "디스펜서 위 화면"
+   },
+   "points": [
+    "비스포크 AI 3도어, 내부 카메라로 목록 정리",
+    "북미 시장용으로 공개, 국내 출시 여부는 미확인"
+   ],
+   "source": "세계일보, 브릿지경제",
+   "image": "photos/fridge.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/35618205/",
+   "focus": "50% 65%"
+  }
+ ],
+ "caption": "1kg이 안 되는 16형 노트북이 나옵니다 💻\n\n1월 6일(현지시간) 라스베이거스에서 열리는 CES 2027에 앞서 공개된 제품 4가지입니다.\n\n1️⃣ LG 그램 프로 2027: 990g, 최대 26시간 사용. 1월 5일부터 국내 순차 출시\n2️⃣ LG 쿼드 컬러 마이크로 RGB AI TV: 116형, 4색 광원\n3️⃣ LG 울트라기어 에보: 45형 5K2K OLED, 최대 1700니트\n4️⃣ 삼성 비스포크 AI 3도어 냉장고: 식재료 목록 자동 정리, 북미 시장용\n\n수치는 모두 제조사 발표 기준이며 직접 써 본 후기가 아닙니다.\n\n이 중에 하나만 고른다면 무엇인가요?\n\n출처: 한국경제, 브릿지경제, 세계일보\n사진: Pexels (참고 이미지, 실제 제품이 아닙니다)\n12월 26일 기준\n\n#CES2027 #LG그램 #게이밍모니터 #삼성비스포크 #전자제품",
+ "sources": [
+  "https://www.hankyung.com/article/202612201044g",
+  "https://www.viva100.com/article/20261220500356",
+  "https://www.segye.com/newsView/20261220508353"
+ ]
+}
