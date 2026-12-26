@@ -18,6 +18,8 @@ CHIP = '<rect x="560" y="760" width="460" height="460" rx="36"/><rect x="660" y=
 # 배경, 강조색, 글자색, 배경 무늬
 THEMES = {
     "전자제품 소식": ("#10131c", "#5ab0ff", "#ffffff", CHIP),
+    "삼성전자 소식": ("#0a1f5c", "#7fb8ff", "#ffffff", CHIP),
+    "SK하이닉스 소식": ("#3a0d16", "#ff8a4c", "#ffffff", CHIP),
     "장비 리뷰": ("#1c1410", "#ff9a3d", "#ffffff", CHIP),
 }
 CSS = """@font-face{font-family:P;src:url(%s);font-weight:45 920}*{box-sizing:border-box;margin:0;padding:0}
