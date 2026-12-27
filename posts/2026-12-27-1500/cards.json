@@ -30,7 +30,14 @@
    "source": "파이낸셜뉴스, Notebookcheck",
    "image": "photos/glasses.jpg",
    "credit": "참고 이미지, Pexels",
-   "photo_page": "https://www.pexels.com/photo/131018/"
+   "photo_page": "https://www.pexels.com/photo/131018/",
+   "photos": [
+    {
+     "image": "photos/cover.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/845247/"
+    }
+   ]
   },
   {
    "type": "issue",
@@ -63,7 +70,19 @@
    "image": "photos/phone.jpg",
    "credit": "참고 이미지, Pexels",
    "photo_page": "https://www.pexels.com/photo/5208772/",
-   "focus": "50% 85%"
+   "focus": "50% 85%",
+   "photos": [
+    {
+     "image": "photos/37475677.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/37475677/"
+    },
+    {
+     "image": "photos/4526481.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/4526481/"
+    }
+   ]
   },
   {
    "type": "issue",
@@ -79,7 +98,19 @@
    "source": "Notebookcheck",
    "image": "photos/sd.jpg",
    "credit": "참고 이미지, Pexels",
-   "photo_page": "https://www.pexels.com/photo/1738643/"
+   "photo_page": "https://www.pexels.com/photo/1738643/",
+   "photos": [
+    {
+     "image": "photos/175449.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/175449/"
+    },
+    {
+     "image": "photos/11189044.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/11189044/"
+    }
+   ]
   }
  ],
  "caption": "네덜란드에서 메타 AI 안경을 팔 수 없게 됐습니다 🕶️\n\n1️⃣ 암스테르담 지방법원이 24일 메타 스마트안경 판매 중단을 명령했습니다. 임시 결정이고 네덜란드에만 적용됩니다. 메타는 항소할 계획입니다.\n2️⃣ 스팀덱의 올해 판매가 작년보다 76% 줄었다는 추정이 나왔습니다. 밸브가 발표한 수치는 아닙니다.\n3️⃣ iQOO 16R로 보이는 폰의 사양이 유출됐습니다. 9,100mAh 배터리와 2억 화소 카메라입니다.\n4️⃣ 렉사가 PCIe 4.0을 쓰는 SD 9.0 카드를 공개했습니다.\n\n카메라 달린 안경, 우리나라에서도 규제해야 할까요?\n\n출처: 파이낸셜뉴스, Notebookcheck\n사진: Pexels (참고 이미지, 소개한 제품이 아닐 수 있습니다)\n12월 27일 낮 12시 30분 기준. 직접 써 본 후기가 아닙니다.\n\n#스마트안경 #메타 #스팀덱 #스마트폰 #전자제품",

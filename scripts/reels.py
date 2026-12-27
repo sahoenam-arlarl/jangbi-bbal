@@ -1,6 +1,7 @@
 """카드 발행이 끝난 회차를 세로 영상으로 만들어 인스타 릴스와 유튜브 쇼츠에 올린다.
 
 python3 scripts/reels.py            카드가 발행됐고 아직 영상이 없는 회차를 올린다
+    환경 변수 FOLDERS에 회차 폴더를 띄어 적으면 시각과 상관없이 그 회차만 올린다
 python3 scripts/reels.py list       올릴 회차만 출력한다
 python3 scripts/reels.py check <폴더>  영상을 만들고 연결을 확인한다. 게시하지 않는다
 
@@ -35,10 +36,12 @@ def save(folder, **values):
 
 def waiting(now):
     wanted = {"instagram"} | (set() if yt.missing() else {"youtube"})
+    named = {Path(f).name for f in os.environ.get("FOLDERS", "").split()}  # 사람이 직접 고른 회차
     found = []
     for done in Path("posts").glob("*/posted.json"):
         at = slot(done.parent)
-        if at and at >= START and now - LATE <= at <= now and wanted - set(record(done.parent)):
+        chosen = done.parent.name in named if named else at and at >= START and now - LATE <= at <= now
+        if at and chosen and wanted - set(record(done.parent)):
             found.append((at, done.parent))
     return [folder for _, folder in sorted(found)]
 

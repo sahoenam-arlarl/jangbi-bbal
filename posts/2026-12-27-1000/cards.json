@@ -29,7 +29,19 @@
    "source": "이데일리, Company Chronicle",
    "image": "photos/memory.jpg",
    "credit": "참고 이미지, Pexels",
-   "photo_page": "https://www.pexels.com/photo/1105379/"
+   "photo_page": "https://www.pexels.com/photo/1105379/",
+   "photos": [
+    {
+     "image": "photos/38361201.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/38361201/"
+    },
+    {
+     "image": "photos/40933989.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/40933989/"
+    }
+   ]
   },
   {
    "type": "issue",
@@ -45,7 +57,19 @@
    "source": "글로벌이코노믹, ad-hoc-news",
    "image": "photos/server.jpg",
    "credit": "참고 이미지, Pexels",
-   "photo_page": "https://www.pexels.com/photo/4508751/"
+   "photo_page": "https://www.pexels.com/photo/4508751/",
+   "photos": [
+    {
+     "image": "photos/29769669.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/29769669/"
+    },
+    {
+     "image": "photos/5480781.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/5480781/"
+    }
+   ]
   },
   {
    "type": "issue",
@@ -58,7 +82,19 @@
    "source": "뉴데일리, 파이낸셜뉴스, TIKR",
    "image": "photos/capitol.jpg",
    "credit": "참고 이미지, Pexels",
-   "photo_page": "https://www.pexels.com/photo/18689702/"
+   "photo_page": "https://www.pexels.com/photo/18689702/",
+   "photos": [
+    {
+     "image": "photos/17507798.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/17507798/"
+    },
+    {
+     "image": "photos/7016972.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/7016972/"
+    }
+   ]
   }
  ],
  "caption": "SK하이닉스가 차세대 AI 메모리 HBM4E 양산을 앞당겼습니다 🚀\n\n1️⃣ 27일 HBM4E 개발을 마치고 8단 32GB 제품 양산에 들어갔다고 발표했습니다. 핀당 16Gbps 이상, 전력 효율은 HBM4보다 20% 이상 좋아졌다고 합니다. (회사 발표 기준)\n2️⃣ 24일에는 AI·반도체 펀드에 13조 4천억 원(100억 달러)을 출자한다고 공시했습니다. 2027년에 분기별로 나눠 냅니다.\n3️⃣ 미국의 수출통제 현대화법이 의회를 통과했고, 트럼프 대통령은 서명하겠다고 밝혔습니다. 우시와 다롄의 기존 공장은 규제 일부에서 예외가 될 수 있지만, 장비 반입 허가는 따로 받아야 합니다.\n\n셋 중 어떤 소식이 가장 중요해 보이나요?\n\n출처: 이데일리, Company Chronicle, 글로벌이코노믹, ad-hoc-news, 뉴데일리, 파이낸셜뉴스, TIKR\n사진: Pexels (참고 이미지, 실제 제품이나 시설이 아닙니다)\n12월 27일 오전 9시 30분 기준. 투자 권유가 아닙니다.\n\n#SK하이닉스 #HBM4E #반도체 #AI반도체 #IT뉴스",
