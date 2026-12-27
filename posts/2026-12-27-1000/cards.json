@@ -1,0 +1,74 @@
+{
+ "category": "SK하이닉스 소식",
+ "date": "12월 27일 일요일",
+ "topic": "SK하이닉스 HBM4E 8단 조기 양산, AI·반도체 펀드 13조 4천억 원 출자, 미국 칩 통제법과 중국 공장",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "HBM4E 양산\n앞당겼다",
+   "items": [
+    "차세대 HBM4E, 8단부터 조기 양산",
+    "AI·반도체 펀드에 13조 4천억 원",
+    "미국 칩 통제법, 중국 공장 영향은"
+   ],
+   "image": "photos/cover.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/6636497/"
+  },
+  {
+   "type": "issue",
+   "title": "차세대 AI 메모리\nHBM4E 양산 시작",
+   "stat": {
+    "value": "32GB",
+    "label": "D램 8개를 쌓은 8단 제품"
+   },
+   "points": [
+    "핀당 16Gbps 이상, 전력 효율 20% 이상 개선 (회사 발표, HBM4 대비)",
+    "고객사 이름과 물량, 가격은 공개하지 않음"
+   ],
+   "source": "이데일리, Company Chronicle",
+   "image": "photos/memory.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/1105379/"
+  },
+  {
+   "type": "issue",
+   "title": "번 돈을 다시\nAI 펀드에 넣는다",
+   "stat": {
+    "value": "13.4조 원",
+    "label": "미화 100억 달러, 24일 공시"
+   },
+   "points": [
+    "2027년 한 해 동안 분기별로 나눠 납입",
+    "외부 펀드를 통한 간접투자, 투자처는 미공개"
+   ],
+   "source": "글로벌이코노믹, ad-hoc-news",
+   "image": "photos/server.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/4508751/"
+  },
+  {
+   "type": "issue",
+   "title": "미국 칩 통제법\n중국 공장은 어떻게",
+   "points": [
+    "의회 통과, 트럼프 대통령은 24일 서명하겠다고 밝힘",
+    "우시와 다롄의 기존 공장은 규제 일부에서 예외가 될 수 있음",
+    "장비 반입 허가는 해마다 필요, 내년 허가는 미확인"
+   ],
+   "source": "뉴데일리, 파이낸셜뉴스, TIKR",
+   "image": "photos/capitol.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/18689702/"
+  }
+ ],
+ "caption": "SK하이닉스가 차세대 AI 메모리 HBM4E 양산을 앞당겼습니다 🚀\n\n1️⃣ 27일 HBM4E 개발을 마치고 8단 32GB 제품 양산에 들어갔다고 발표했습니다. 핀당 16Gbps 이상, 전력 효율은 HBM4보다 20% 이상 좋아졌다고 합니다. (회사 발표 기준)\n2️⃣ 24일에는 AI·반도체 펀드에 13조 4천억 원(100억 달러)을 출자한다고 공시했습니다. 2027년에 분기별로 나눠 냅니다.\n3️⃣ 미국의 수출통제 현대화법이 의회를 통과했고, 트럼프 대통령은 서명하겠다고 밝혔습니다. 우시와 다롄의 기존 공장은 규제 일부에서 예외가 될 수 있지만, 장비 반입 허가는 따로 받아야 합니다.\n\n셋 중 어떤 소식이 가장 중요해 보이나요?\n\n출처: 이데일리, Company Chronicle, 글로벌이코노믹, ad-hoc-news, 뉴데일리, 파이낸셜뉴스, TIKR\n사진: Pexels (참고 이미지, 실제 제품이나 시설이 아닙니다)\n12월 27일 오전 9시 30분 기준. 투자 권유가 아닙니다.\n\n#SK하이닉스 #HBM4E #반도체 #AI반도체 #IT뉴스",
+ "sources": [
+  "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01216886645682784",
+  "https://thecompanychronicle.com/story/sk-hynix-hbm4e-mass-production-early-8-high-december-26-2026",
+  "https://www.g-enews.com/article/Economy/2026/12/202612240817536284923c501012_1",
+  "https://www.ad-hoc-news.de/boerse/news/corporate-news/sk-hynix-stock-board-approves-10-billion-ai-fund/70701596",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/26/2026122650006.html",
+  "https://www.fnnews.com/news/202612211809486490",
+  "https://finance.yahoo.com/markets/stocks/articles/trump-reportedly-rules-veto-china-175022414.html"
+ ]
+}
