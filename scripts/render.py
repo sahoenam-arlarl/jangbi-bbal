@@ -89,6 +89,9 @@ def check(spec, folder):
             bad.append(f"{i}장 사진 파일이 없습니다: {c['image']}")
         if c.get("image") and not (c.get("credit") and c.get("photo_page")):
             bad.append(f"{i}장 사진에 credit과 photo_page가 필요합니다")
+        for p in c.get("photos", []):  # 영상에만 쓰는 추가 사진
+            if not (p.get("image") and p.get("credit") and p.get("photo_page")) or not (folder / p["image"]).exists():
+                bad.append(f"{i}장 photos에는 image, credit, photo_page와 실제 파일이 필요합니다: {p.get('image')}")
     if not spec["cards"][0].get("image"):
         bad.append("표지에는 사진이 있어야 합니다")
     if not spec.get("sources"):

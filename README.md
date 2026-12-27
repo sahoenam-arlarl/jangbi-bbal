@@ -40,8 +40,18 @@
 2. `data/history.csv`와 최근 `posts/*/cards.json`을 읽고 이미 다룬 소식을 뺍니다.
 3. 기사나 제조사 발표를 열어 확인하고, `drafts/sample/cards.json`과 같은 형식으로 `posts/<회차>/cards.json`을 씁니다.
 4. `python3 scripts/photo.py pexels <번호> posts/<회차>/photos/이름.jpg` 또는 `commons "File:..."`로 사진을 받습니다.
+   영상에 쓸 사진도 소식마다 2~3장 더 받아 그 카드의 `photos`에 `[{"image": "photos/이름.jpg", "credit": "...", "photo_page": "..."}]`로 적습니다. 카드에는 나오지 않고 릴스·쇼츠에만 나옵니다. 소식과 어울리는지 눈으로 확인합니다.
 5. `python3 scripts/render.py posts/<회차>`로 그리고 모든 장을 눈으로 확인합니다. (Chrome, Pillow 필요)
 6. main에 푸시하면 폴더 이름의 시각에 발행합니다. 발행 50분 전부터 푸시할 수 있고, 3시간 넘게 지난 회차는 발행하지 않습니다.
+
+## 릴스와 쇼츠
+계정 주인이 2026-12-27에 같은 소식을 인스타 릴스와 유튜브 쇼츠(https://www.youtube.com/@life_is_itembbal)로도, 사진을 많이 넣고 효과음을 넣어 자동 발행해 달라고 했습니다.
+- 카드 발행이 끝나면 reels 워크플로가 `cards.json`으로 세로 영상을 만들어 올립니다. 회차마다 따로 실행할 것은 없고, `photos`만 넉넉히 준비합니다. 사진이 모자라면 같은 사진을 확대해 씁니다.
+- 결과는 `posts/<회차>/reel.json`에 남습니다. 한쪽이 실패해도 다른 쪽은 올라가고, 4시간 안에 reels를 다시 실행하면 빠진 쪽만 올립니다. 영상이 실패해도 카드 발행에는 영향이 없습니다.
+- 미리 보기: `python3 scripts/video.py posts/<회차> /tmp/v.mp4` (Chrome, ffmpeg, playwright, numpy 필요). 영상 파일은 저장소에 넣지 않습니다.
+- 효과음과 배경 비트는 `scripts/sound.py`가 직접 합성합니다. 다른 음원을 넣지 않습니다.
+- 유튜브 시크릿은 `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`(범위 youtube.upload, youtube.readonly)입니다. 없으면 릴스만 올립니다. 다른 채널의 토큰이면 올리지 않습니다. 연결용 앱은 구글 클라우드 프로젝트 arlarl-youtube입니다.
+- 연결 확인: Actions > reels > Run workflow에서 check에 회차 폴더를 적습니다. 게시하지 않습니다.
 
 ## 규칙
 - 직접 연 기사나 제조사 발표에서 확인한 사실만 씁니다. 가격, 사양, 출시일은 원문과 다시 맞춰 봅니다.

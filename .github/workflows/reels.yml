@@ -1,0 +1,61 @@
+name: reels
+on:
+  workflow_run:  # 카드 발행이 끝나면 이어서 실행한다. 여기서 실패해도 카드 발행에는 영향이 없다
+    workflows: [publish]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      check:
+        description: "연결만 확인할 회차 폴더 (예: posts/2026-12-27-1300). 게시하지 않는다. 비우면 밀린 회차를 올린다"
+        default: ""
+permissions:
+  contents: write
+concurrency: reels
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CHECK: ${{ inputs.check }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ vars.IG_USER_ID }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: todo
+        run: python3 scripts/reels.py list
+      - name: 영상 도구 설치
+        if: steps.todo.outputs.folders || inputs.check
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install --quiet --break-system-packages playwright numpy pillow
+      - name: 연결 확인
+        if: inputs.check
+        run: python3 scripts/reels.py check "$CHECK"
+      - id: reels
+        name: 릴스·쇼츠 발행
+        if: steps.todo.outputs.folders && !inputs.check
+        run: python3 scripts/reels.py
+      - name: 발행 기록 저장
+        if: always() && steps.todo.outputs.folders && !inputs.check
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add posts
+          git diff --cached --quiet || (git commit -m "Record published reel" && git pull --rebase && git push)
+      - name: 텔레그램 알림
+        if: always() && steps.todo.outputs.folders && !inputs.check
+        continue-on-error: true
+        timeout-minutes: 2
+        run: python3 scripts/notify.py reels
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          POSTED_FOLDER: ${{ steps.todo.outputs.folders }}
+          PUBLISH_OUTCOME: ${{ steps.reels.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

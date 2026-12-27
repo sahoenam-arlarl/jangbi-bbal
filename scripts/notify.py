@@ -1,6 +1,8 @@
 """발행 결과를 텔레그램으로 알린다. 토큰과 chat id는 절대 출력하지 않는다.
 
 python3 scripts/notify.py        발행 결과 알림. 시크릿이 없거나 전송에 실패해도 오류로 끝나지 않는다.
+python3 scripts/notify.py reels  릴스·쇼츠 발행 결과 알림
+python3 scripts/notify.py ready  릴스·쇼츠 연결을 마쳤다는 알림. 실패하면 오류로 끝난다.
 python3 scripts/notify.py test   연결 확인용 메시지. 실패하면 오류로 끝난다.
 """
 import json
@@ -62,14 +64,31 @@ def result_text():
     return "\n\n".join(lines) or None  # 새로 발행한 것이 없으면 알리지 않는다
 
 
+def reels_text():
+    lines = []
+    for folder in os.environ.get("POSTED_FOLDER", "").split():
+        path = Path(folder) / "reel.json"
+        done = json.loads(path.read_text()) if path.exists() else {}
+        links = [f"{name}: {done[key].get('permalink', '')}" for key, name in (("instagram", "릴스"), ("youtube", "쇼츠")) if key in done]
+        if links:
+            topic = json.loads((Path(folder) / "cards.json").read_text(encoding="utf-8"))["topic"]
+            lines.append("\n".join([f"🎬 [전자제품] 영상 발행 완료\n{topic}", *links]))
+    if os.environ.get("PUBLISH_OUTCOME") == "failure":
+        lines.append(f"⚠️ [전자제품] 릴스·쇼츠 발행 중 오류\n원인 확인: {os.environ.get('RUN_URL', '')}")
+    return "\n\n".join(lines) or None
+
+
 def main():
+    if sys.argv[1:] == ["ready"]:
+        problem = send("🎬 [전자제품] 유튜브 쇼츠와 인스타 릴스 발행 준비가 끝났습니다.\n카드가 발행될 때마다 같은 소식이 영상으로도 올라갑니다.")
+        sys.exit(problem and f"실패: {problem}")
     if sys.argv[1:] == ["test"]:
         problem = send("🔔 [전자제품] 인스타그램 발행 알림이 연결되었습니다.")
         if problem and TOKEN and CHAT:
             problem += "\n진단: " + diagnose()
         sys.exit(problem and f"실패: {problem}")
     try:
-        text = result_text()
+        text = reels_text() if sys.argv[1:] == ["reels"] else result_text()
         print("알릴 내용이 없습니다." if text is None else send(text) or "텔레그램 알림을 보냈습니다.")
     except Exception as e:
         print(f"알림을 건너뜁니다 ({type(e).__name__})")
