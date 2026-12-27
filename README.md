@@ -50,7 +50,7 @@
 - 결과는 `posts/<회차>/reel.json`에 남습니다. 한쪽이 실패해도 다른 쪽은 올라가고, 4시간 안에 reels를 다시 실행하면 빠진 쪽만 올립니다. 영상이 실패해도 카드 발행에는 영향이 없습니다.
 - 미리 보기: `python3 scripts/video.py posts/<회차> /tmp/v.mp4` (Chrome, ffmpeg, playwright, numpy 필요). 영상 파일은 저장소에 넣지 않습니다.
 - 효과음과 배경 비트는 `scripts/sound.py`가 직접 합성합니다. 다른 음원을 넣지 않습니다.
-- 유튜브 시크릿은 `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`(범위 youtube.upload, youtube.readonly)입니다. 없으면 릴스만 올립니다. 다른 채널의 토큰이면 올리지 않습니다. 연결용 앱은 구글 클라우드 프로젝트 arlarl-youtube입니다.
+- 유튜브 시크릿은 `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`(범위 youtube.upload, youtube.readonly)입니다. 없으면 릴스만 올립니다. 다른 채널의 토큰이면 올리지 않습니다. 연결용 앱은 구글 클라우드 프로젝트 arlarl-youtube입니다.
 - 연결 확인: Actions > reels > Run workflow에서 check에 회차 폴더를 적습니다. 게시하지 않습니다.
 
 ## 규칙

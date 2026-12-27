@@ -7,7 +7,8 @@ import urllib.parse
 import urllib.request
 
 HANDLE = "@life_is_itembbal"  # 이 채널이 아니면 올리지 않는다
-KEYS = ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")
+CLIENT_ID = "275193004956-i1hh0ugd1bukm7a6o4flbv67ipqd05pj.apps.googleusercontent.com"  # 구글 프로젝트 arlarl-youtube. 공개되어도 되는 값
+KEYS = ("YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")
 API = "https://www.googleapis.com"
 
 
@@ -37,8 +38,8 @@ def send(url, data=None, headers=None, method=None, timeout=120):
 
 class Channel:
     def __init__(self):
-        cid, secret, refresh = (os.environ[k].strip() for k in KEYS)
-        form = {"client_id": cid, "client_secret": secret, "refresh_token": refresh, "grant_type": "refresh_token"}
+        secret, refresh = (os.environ[k].strip() for k in KEYS)
+        form = {"client_id": CLIENT_ID, "client_secret": secret, "refresh_token": refresh, "grant_type": "refresh_token"}
         self.auth = {"Authorization": "Bearer " + send("https://oauth2.googleapis.com/token", urllib.parse.urlencode(form).encode())[1]["access_token"]}
         items = self.get("channels", part="snippet,contentDetails", mine="true").get("items", [])
         seen = [c["snippet"].get("customUrl", "?") for c in items]
