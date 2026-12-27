@@ -1,0 +1,163 @@
+{
+ "category": "삼성전자 소식",
+ "date": "12월 28일 월요일",
+ "topic": "삼성전자 CES 2027 첫 휴머노이드 공개 예정, TV 신제품 예고, 4분기 실적 전망, 신년 사장단 만찬",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "삼성 첫 휴머노이드\nCES에서 나온다",
+   "items": [
+    "사람 크기 제조용 로봇 공개 예정",
+    "새 TV 라인업 예고 영상",
+    "4분기 영업이익 전망 127조 원대",
+    "이재용 회장, 2일 신년 사장단 만찬"
+   ],
+   "image": "photos/8294554.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/8294554/"
+  },
+  {
+   "type": "issue",
+   "title": "공장에서 일할\n삼성 첫 휴머노이드",
+   "stat": {
+    "value": "2종",
+    "label": "사람 크기 제조용, 소형 연구용"
+   },
+   "points": [
+    "로봇 손에 폴더블폰의 정밀 가공 기술 적용",
+    "내년 하반기 생산라인 시범 투입은 업계 관측"
+   ],
+   "source": "지디넷코리아, 머니투데이",
+   "image": "photos/18799044.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/18799044/",
+   "photos": [
+    {
+     "image": "photos/8386363.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/8386363/"
+    },
+    {
+     "image": "photos/8849283.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/8849283/"
+    },
+    {
+     "image": "photos/8294554.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/8294554/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "새 TV 공개 예고\n더 퍼스트룩 2027",
+   "stat": {
+    "value": "1월 5일",
+    "label": "한국시간 낮 12시 발표 행사"
+   },
+   "points": [
+    "라스베이거스에서 5~7일 단독 전시",
+    "새 라인업 예고 영상 공개, 모델과 가격은 미공개"
+   ],
+   "source": "삼성전자 발표",
+   "image": "photos/39338464.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/39338464/",
+   "photos": [
+    {
+     "image": "photos/11701160.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/11701160/"
+    },
+    {
+     "image": "photos/38525190.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/38525190/"
+    },
+    {
+     "image": "photos/3909429.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/3909429/"
+    },
+    {
+     "image": "photos/18003829.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/18003829/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "삼성전자 4분기\n역대 최대 이익 전망",
+   "stat": {
+    "value": "127.4조 원",
+    "label": "영업이익 전망 평균, 23일 기준"
+   },
+   "points": [
+    "매출 전망은 218.5조 원",
+    "증권사 전망치로, 회사가 발표한 실적이 아님"
+   ],
+   "source": "에프앤가이드, 아시아투데이, 뉴스1",
+   "image": "photos/40933989.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/40933989/",
+   "photos": [
+    {
+     "image": "photos/38361201.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/38361201/"
+    },
+    {
+     "image": "photos/39808538.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/39808538/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "이재용 회장\n새해 사장단 만찬",
+   "stat": {
+    "value": "1월 2일",
+    "label": "서울 서초사옥, 토요일"
+   },
+   "points": [
+    "전영현 부회장, 노태문 사장 등 참석 예정",
+    "로봇과 AI 데이터센터 냉난방 논의 관측"
+   ],
+   "source": "디지털데일리, 머니투데이",
+   "image": "photos/11474211.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/11474211/",
+   "photos": [
+    {
+     "image": "photos/38966645.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/38966645/"
+    },
+    {
+     "image": "photos/29410666.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/29410666/"
+    },
+    {
+     "image": "photos/18495179.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/18495179/"
+    }
+   ]
+  }
+ ],
+ "caption": "삼성전자가 다음 달 CES 2027에서 첫 휴머노이드 로봇을 공개할 예정입니다 🤖\n\n1️⃣ 보도에 따르면 사람 크기의 제조용 로봇과 소형 연구용 로봇, 두 가지를 선보입니다. 내년 하반기 생산라인에 시범 투입한다는 이야기는 업계 관측입니다.\n2️⃣ 삼성전자가 새 TV 라인업을 예고하는 영상을 공개했습니다. 발표 행사 '더 퍼스트룩 2027'은 한국시간 1월 5일 낮 12시(현지 4일 저녁 7시)에 열립니다.\n3️⃣ 증권사들이 내다본 삼성전자 4분기 영업이익은 평균 127조 4,280억 원입니다. (에프앤가이드, 12월 23일 기준) 전망대로면 역대 최대이지만, 회사가 발표한 실적은 아닙니다.\n4️⃣ 이재용 회장이 1월 2일 서초사옥에서 계열사 사장단과 신년 만찬을 할 것으로 알려졌습니다.\n\n집에 로봇이 온다면 어떤 일을 맡기고 싶으세요?\n\n출처: 지디넷코리아, 머니투데이, 삼성전자 발표(MENAFN), 아시아투데이, 뉴스1, 디지털데일리, 한국경제TV\n사진: Pexels(참고 이미지, 실제 제품과 행사 장면이 아닙니다)\n12월 28일 오전 8시 30분 기준. 투자 권유가 아닙니다.\n\n#삼성전자 #CES2027 #휴머노이드 #TV #IT뉴스",
+ "sources": [
+  "https://zdnet.co.kr/view/?no=20261226193224",
+  "https://www.mt.co.kr/index.php/en/industry/2026/11/29/2026112909581614979",
+  "https://menafn.com/1112169221/Samsung-Unveils-The-First-Look-2027-Teaser",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009718",
+  "https://www.news1.kr/industry/general-industry/6398567",
+  "https://www.ddaily.co.kr/page/view/2026122710310875121",
+  "https://mt.co.kr/en/industry/2026/12/27/2026122713424533384",
+  "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270041"
+ ]
+}
