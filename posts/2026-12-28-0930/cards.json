@@ -1,0 +1,104 @@
+{
+ "category": "SK하이닉스 소식",
+ "date": "12월 28일 월요일",
+ "topic": "하나증권 SK하이닉스 4분기 영업이익 전망 98.7조 원으로 하향, CES 2027 고객사 전용 전시관",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "하이닉스 4분기\n눈높이 낮아졌다",
+   "items": [
+    "하나증권, 영업이익 전망 3.3% 하향",
+    "CES 2027에선 고객사 전용 전시관"
+   ],
+   "image": "photos/6755086.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/6755086/"
+  },
+  {
+   "type": "issue",
+   "title": "4분기 실적 전망\n3.3% 낮췄다",
+   "table": [
+    [
+     "하나증권 전망",
+     "기존",
+     "변경"
+    ],
+    [
+     "매출",
+     "127.5조 원",
+     "123.6조 원"
+    ],
+    [
+     "영업이익",
+     "102.1조 원",
+     "98.7조 원"
+    ]
+   ],
+   "points": [
+    "스마트폰·PC 수요 부진과 연말 재고 조정 반영",
+    "전망대로면 영업이익은 1년 전의 5배 이상"
+   ],
+   "source": "서울경제, 파이낸셜뉴스",
+   "image": "photos/5561910.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/5561910/",
+   "photos": [
+    {
+     "image": "photos/7693219.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/7693219/"
+    },
+    {
+     "image": "photos/40342984.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/40342984/"
+    },
+    {
+     "image": "photos/6755086.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/6755086/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "CES 2027에서는\n고객사만 만난다",
+   "stat": {
+    "value": "1월 6~9일",
+    "label": "미국 라스베이거스, 현지시간"
+   },
+   "points": [
+    "일반 공개 없이 고객사 전용 전시관 운영 예정",
+    "서버용 D램과 기업용 SSD 중심 소개는 전망"
+   ],
+   "source": "팝콘뉴스, 코리아헤럴드",
+   "image": "photos/37605910.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/37605910/",
+   "photos": [
+    {
+     "image": "photos/18003829.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/18003829/"
+    },
+    {
+     "image": "photos/6466141.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/6466141/"
+    },
+    {
+     "image": "photos/3909429.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/3909429/"
+    }
+   ]
+  }
+ ],
+ "caption": "증권사가 SK하이닉스의 4분기 실적 전망을 조금 낮췄습니다 📉\n\n1️⃣ 하나증권은 28일 SK하이닉스의 4분기 영업이익 전망을 102조 690억 원에서 98조 7,030억 원으로 3.3% 내렸습니다. 스마트폰과 PC 수요가 약하고 연말 재고 조정이 겹쳐 D램과 낸드 출하가 예상보다 적을 것으로 봤습니다. 그래도 1년 전보다는 415% 많은 금액입니다. 증권사 한 곳의 전망이며 회사가 발표한 실적이 아닙니다.\n2️⃣ SK하이닉스는 1월 6일부터 9일까지 열리는 CES 2027에서 고객사 전용 비공개 전시관을 운영할 예정입니다. 어떤 제품을 보여줄지는 아직 공개하지 않았습니다.\n\n요즘 스마트폰이나 PC, 바꿀 계획이 있으세요?\n\n출처: 서울경제, 파이낸셜뉴스, 팝콘뉴스, 코리아헤럴드\n사진: Pexels (참고 이미지, 실제 제품이나 시설이 아닙니다)\n12월 28일 오전 9시 15분 기준. 투자 권유가 아닙니다.\n\n#SK하이닉스 #반도체 #CES2027 #메모리 #IT뉴스",
+ "sources": [
+  "https://m.sedaily.com/article/20131460",
+  "https://www.fnnews.com/news/202612280757589663",
+  "http://www.popcornnews.net/news/articleView.html?idxno=144965",
+  "https://www.koreaherald.com/article/10964017"
+ ]
+}
