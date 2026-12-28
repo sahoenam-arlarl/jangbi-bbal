@@ -1,0 +1,111 @@
+{
+ "category": "삼성전자 소식",
+ "date": "12월 29일 화요일",
+ "topic": "삼성전자 반도체 협력사 해킹으로 개인정보 유출, EHS 올인원 히트펌프 국내 출시, 이재용 회장 반도체 직원 간담회",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "협력사 해킹에\n삼성 개인정보 유출",
+   "items": [
+    "반도체 부문 개인정보 약 1,600건 유출",
+    "냉방·난방·온수 한 번에, EHS 올인원",
+    "이재용 회장, 새해 반도체 직원 간담회"
+   ],
+   "image": "photos/5829726.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/5829726/"
+  },
+  {
+   "type": "issue",
+   "title": "반도체 협력사 해킹\n개인정보 유출",
+   "stat": {
+    "value": "약 1,600건",
+    "label": "이름, 휴대전화와 회사 전화번호"
+   },
+   "points": [
+    "협력사에서 훔친 인증서로 업무용 클라우드 접속",
+    "개인정보보호위원회가 23일 조사 시작"
+   ],
+   "source": "한국경제TV, VLSI Korea",
+   "image": "photos/5926392.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/5926392/",
+   "photos": [
+    {
+     "image": "photos/5829726.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/5829726/"
+    },
+    {
+     "image": "photos/37052613.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/37052613/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "냉방·난방·온수를\n실외기 한 대로",
+   "stat": {
+    "value": "최대 65℃",
+    "label": "영하 5℃ 날씨의 온수, 회사 발표"
+   },
+   "points": [
+    "가정용 히트펌프 'EHS 올인원' 국내 출시",
+    "영하 25℃에서도 난방 가능, 가격은 미확인"
+   ],
+   "source": "아시아투데이, 이투데이",
+   "image": "photos/29733062.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/29733062/",
+   "photos": [
+    {
+     "image": "photos/33679009.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/33679009/"
+    },
+    {
+     "image": "photos/18091484.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/18091484/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "이재용 회장, 새해\n반도체 직원 만난다",
+   "stat": {
+    "value": "1월 4일",
+    "label": "용인 기흥캠퍼스, 새해 첫 근무일"
+   },
+   "points": [
+    "직원 질문에 회장이 답하는 간담회로 알려짐",
+    "한국경제 단독 보도, 회사 공식 발표는 아님"
+   ],
+   "source": "한국경제",
+   "image": "photos/6950183.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/6950183/",
+   "photos": [
+    {
+     "image": "photos/8344905.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/8344905/"
+    },
+    {
+     "image": "photos/29708279.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/29708279/"
+    }
+   ]
+  }
+ ],
+ "caption": "삼성전자 반도체 부문의 개인정보가 협력사 해킹으로 유출됐습니다 🔐\n\n1️⃣ 이달 6~8일 해커가 협력사에서 훔친 인증서로 삼성전자 업무용 클라우드에 접속해 약 1,600건을 빼냈습니다. 이름과 휴대전화 번호, 회사 전화번호 등입니다. 삼성전자는 11일 신고했고, 개인정보보호위원회가 23일부터 조사하고 있습니다.\n2️⃣ 삼성전자가 가정용 히트펌프 'EHS 올인원'을 국내에 출시했습니다. 실외기 한 대로 냉방, 바닥 난방, 온수를 모두 쓸 수 있습니다. 영하 5℃에서 최대 65℃ 온수를 낸다는 것은 회사 발표 기준입니다.\n3️⃣ 한국경제 단독 보도에 따르면 이재용 회장이 1월 4일 기흥캠퍼스에서 반도체 직원들과 간담회를 엽니다. 회사가 공식 발표한 일정은 아닙니다.\n\n회장님께 직접 질문할 수 있다면 무엇을 묻고 싶으세요?\n\n출처: 한국경제TV, VLSI Korea, 아시아투데이, 이투데이, 한국경제\n사진: Pexels (참고 이미지, 실제 인물이나 제품이 아닙니다)\n12월 29일 오전 6시 30분 기준. 투자 권유가 아닙니다.\n\n#삼성전자 #개인정보 #히트펌프 #반도체 #IT뉴스",
+ "sources": [
+  "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270069",
+  "https://www.vlsi.kr/ko/samsung-ds-supplier-hack-1625-flash-ko/",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010425",
+  "https://www.etoday.co.kr/news/view/2665453",
+  "https://www.hankyung.com/article/2026122866461"
+ ]
+}
