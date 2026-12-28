@@ -1,0 +1,111 @@
+{
+ "category": "전자제품 소식",
+ "date": "12월 28일 월요일",
+ "topic": "아너 X90 프로 맥스 1월 4일 공개, 화웨이 노바 17 뷰 1월 5일 공개, 누비아 V90 프로 필리핀 출시",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "13,500mAh 폰\n1월 4일 나올까",
+   "items": [
+    "아너 X90 프로 맥스, 배터리는 유출 정보",
+    "화웨이 노바 17 뷰, 1월 5일 공개",
+    "누비아 V90 프로, 1억 800만 화소"
+   ],
+   "image": "photos/37475662.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/37475662/"
+  },
+  {
+   "type": "issue",
+   "title": "보조배터리급 폰\n아너 X90 프로 맥스",
+   "stat": {
+    "value": "13,500mAh",
+    "label": "배터리 용량, 유출 정보"
+   },
+   "points": [
+    "1월 4일 중국 공개는 확정",
+    "6.96형 화면과 90W 충전도 유출, 가격은 미정"
+   ],
+   "source": "Notebookcheck, Gizchina",
+   "image": "photos/16814788.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/16814788/",
+   "photos": [
+    {
+     "image": "photos/37475662.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/37475662/"
+    },
+    {
+     "image": "photos/37475677.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/37475677/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "넓적한 화면의\n화웨이 노바 17 뷰",
+   "stat": {
+    "value": "1월 5일",
+    "label": "중국 공개 확정"
+   },
+   "points": [
+    "후면 카메라 3개, 가운데 구멍 뚫린 평면 화면",
+    "6.39형 16:9.5 화면비는 유출 정보"
+   ],
+   "source": "Notebookcheck, GizGuide",
+   "image": "photos/32162277.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/32162277/",
+   "photos": [
+    {
+     "image": "photos/4526481.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/4526481/"
+    },
+    {
+     "image": "photos/41268579.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/41268579/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "1억 800만 화소\n누비아 V90 프로",
+   "stat": {
+    "value": "약 250달러",
+    "label": "필리핀 15,999페소, 쇼피 기준"
+   },
+   "points": [
+    "저장공간 512GB, 6.75형 120Hz 화면",
+    "필리핀 밖 출시는 미확인"
+   ],
+   "source": "Notebookcheck",
+   "image": "photos/41268579.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/41268579/",
+   "photos": [
+    {
+     "image": "photos/32162277.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/32162277/"
+    },
+    {
+     "image": "photos/16814788.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/16814788/"
+    }
+   ]
+  }
+ ],
+ "caption": "배터리가 13,500mAh라고 알려진 스마트폰이 1월 4일 공개됩니다 🔋\n\n1️⃣ 아너가 X90 프로 맥스를 1월 4일 중국에서 공개합니다. 날짜는 확정이지만 13,500mAh 배터리와 90W 충전, 6.96형 화면은 아직 유출 정보입니다.\n2️⃣ 화웨이는 1월 5일 중국에서 노바 17 뷰를 공개합니다. 가로로 넓은 화면이 특징이고, 6.39형과 16:9.5 화면비는 유출 정보입니다.\n3️⃣ 누비아 V90 프로는 필리핀에서 판매를 시작했습니다. 1억 800만 화소 카메라와 512GB 저장공간을 갖췄고, 쇼피에서 15,999페소(약 250달러)입니다.\n\n세 제품 모두 국내 출시는 확인되지 않았습니다.\n\n배터리 큰 폰과 가벼운 폰, 어느 쪽이 더 끌리세요?\n\n출처: Notebookcheck, Gizchina, GizGuide\n사진: Pexels (참고 이미지, 실제 제품이 아닙니다)\n12월 28일 낮 12시 20분 기준.\n\n#스마트폰 #아너 #화웨이 #신제품 #IT뉴스",
+ "sources": [
+  "https://www.notebookcheck.net/New-5G-smartphone-tipped-to-feature-13-500-mAh-battery-and-6-96-inch-display-gets-launch-date.1489156.0.html",
+  "https://www.gizchina.com/honor/honor-x90-pro-max-gets-a-january-4-launch-and-the-battery-race-is-getting-silly",
+  "https://www.notebookcheck.net/Huawei-s-third-widescreen-smartphone-gets-a-launch-date.1489206.0.html",
+  "https://www.gizguide.com/2026/12/huawei-nova-17-view-launch-date.html",
+  "https://www.notebookcheck.net/New-affordable-Android-phone-arrives-with-108-MP-camera-512-GB-storage-and-120-Hz-display.1489207.0.html"
+ ]
+}
