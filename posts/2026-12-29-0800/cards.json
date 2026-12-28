@@ -1,0 +1,119 @@
+{
+ "category": "SK하이닉스 소식",
+ "date": "12월 29일 화요일",
+ "topic": "미국 칩 통제법 서명 없이 1월 1일 발효 전망, SK하이닉스 28일 종가, 3D 적층 메모리 sHBM 개발 보도",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "미국 칩 통제법\n새해 첫날 발효 전망",
+   "items": [
+    "트럼프, 거부도 서명도 않기로",
+    "SK하이닉스 28일 3.74% 하락 마감",
+    "HBM 다음은 GPU 위에 쌓는 sHBM"
+   ],
+   "image": "photos/7711486.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/7711486/"
+  },
+  {
+   "type": "issue",
+   "title": "미국 칩 통제법\n서명 없이 발효로",
+   "stat": {
+    "value": "1월 1일",
+    "label": "발효 예상일, 트럼프는 서명 안 하기로"
+   },
+   "points": [
+    "우시·다롄 공장 장비 반입 허가는 31일 만료",
+    "내년 허가를 다시 받았는지는 아직 미확인"
+   ],
+   "source": "포춘, 이데일리, Chip Dispatch",
+   "image": "photos/32386654.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/32386654/",
+   "photos": [
+    {
+     "image": "photos/8181739.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/8181739/"
+    },
+    {
+     "image": "photos/7711486.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/7711486/"
+    },
+    {
+     "image": "photos/17737857.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/17737857/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "통제법 우려에\n주가는 내렸다",
+   "stat": {
+    "value": "113만 4,000원",
+    "label": "28일 종가, 직전 거래일보다 3.74% 하락"
+   },
+   "points": [
+    "코스피도 2.05% 내린 5,139.09로 마감",
+    "연말 세금 회피 매도도 원인으로 꼽힘"
+   ],
+   "source": "제민일보, 비즈니스코리아",
+   "image": "photos/12999283.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/12999283/",
+   "photos": [
+    {
+     "image": "photos/17737857.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/17737857/"
+    },
+    {
+     "image": "photos/37052613.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/37052613/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "HBM 다음 메모리\nsHBM 개발 속도",
+   "stat": {
+    "value": "3D 적층",
+    "label": "GPU 같은 연산칩 바로 위에 D램을 쌓음"
+   },
+   "points": [
+    "청주 P&T6 공장에 시험 장비 설치 중",
+    "한국경제 단독 보도, 회사 공식 발표는 아님"
+   ],
+   "source": "한국경제, Guru3D",
+   "image": "photos/37052613.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/37052613/",
+   "photos": [
+    {
+     "image": "photos/19356873.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/19356873/"
+    },
+    {
+     "image": "photos/8033476.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/8033476/"
+    }
+   ]
+  }
+ ],
+ "caption": "미국의 대중국 반도체 통제법이 새해 첫날 발효될 전망입니다 🇺🇸\n\n1️⃣ 트럼프 대통령이 거부권을 쓰지 않되 서명도 하지 않기로 했습니다. 이대로면 1월 1일에 자동으로 법이 됩니다. SK하이닉스 우시·다롄 공장의 미국산 장비 반입 허가는 이달 31일 끝나고, 내년 허가가 나왔는지는 아직 확인되지 않았습니다.\n2️⃣ SK하이닉스는 28일 113만 4,000원에 거래를 마쳤습니다. 직전 거래일보다 3.74% 내렸습니다.\n3️⃣ 한국경제는 SK하이닉스가 연산칩 바로 위에 D램을 쌓는 메모리를 'sHBM'으로 이름 짓고, 청주 P&T6 공장에 시험 장비를 들이고 있다고 보도했습니다. 회사가 공식 발표한 내용은 아닙니다.\n\n새해 반도체 소식 중 무엇이 가장 궁금하세요?\n\n출처: 포춘, 이데일리, Chip Dispatch, 제민일보, 비즈니스코리아, 한국경제, Guru3D\n사진: Pexels (참고 이미지, 실제 제품이나 시설이 아닙니다)\n12월 29일 오전 7시 30분 기준. 투자 권유가 아닙니다.\n\n#SK하이닉스 #반도체 #HBM #AI반도체 #IT뉴스",
+ "sources": [
+  "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/",
+  "https://en.edaily.co.kr/news/eda202612285331/",
+  "https://chipdispatch.com/articles/sk-hynix-sells-off-2-9-as-china-tool-waivers-hit-deadline",
+  "https://www.newscj.com/news/articleView.html?idxno=3461312",
+  "https://www.jemin.com/news/articleView.html?idxno=855765",
+  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789",
+  "https://www.hankyung.com/article/202612285925i",
+  "https://www.guru3d.com/story/sk-hynix-said-to-target-2027-shbm-prototype-with-dram-stacked-directly-on-gpu-logic"
+ ]
+}
