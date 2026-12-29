@@ -1,0 +1,143 @@
+{
+ "category": "SK하이닉스 소식",
+ "date": "12월 30일 수요일",
+ "topic": "트렌드포스 2027년 1분기 D램 상승 낸드 하락 전망, 맞춤형 AI칩 HBM 수요 35배 전망, 3D D램 2029년 전망, SK하이닉스 29일 종가",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "새해 D램 오르고\n낸드는 내릴까",
+   "items": [
+    "트렌드포스 1분기 메모리 가격 전망",
+    "맞춤형 AI칩용 HBM 수요 35배 전망",
+    "3D D램 기술, 삼성·SK가 앞서",
+    "SK하이닉스 29일 2.03% 상승 마감"
+   ],
+   "image": "photos/6636474.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/6636474/"
+  },
+  {
+   "type": "issue",
+   "title": "내년 1분기\n메모리 가격 전망",
+   "stat": {
+    "value": "D램 +3~8%",
+    "label": "범용 D램 계약가격, 전 분기 대비"
+   },
+   "points": [
+    "낸드 계약가격은 3~8% 하락 전망",
+    "기업용 SSD는 보합, 낸드 웨이퍼가 가장 큰 하락"
+   ],
+   "source": "트렌드포스 (29일 발표)",
+   "image": "photos/17489150.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/17489150/",
+   "photos": [
+    {
+     "image": "photos/6636474.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/6636474/"
+    },
+    {
+     "image": "photos/17489151.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/17489151/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "맞춤형 AI칩이\nHBM을 더 쓴다",
+   "stat": {
+    "value": "35배",
+    "label": "2028년 수요 전망, 2024년 대비 용량 기준"
+   },
+   "points": [
+    "2028년 비중은 HBM3E가 56.3%로 최대",
+    "HBM4와 HBM4E는 합쳐서 37.7%"
+   ],
+   "source": "카운터포인트리서치, 글로벌이코노믹, AJP",
+   "image": "photos/2105927.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/2105927/",
+   "photos": [
+    {
+     "image": "photos/37730212.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/37730212/"
+    },
+    {
+     "image": "photos/37052613.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/37052613/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "셀까지 쌓는\n3D D램",
+   "stat": {
+    "value": "2029년쯤",
+    "label": "첫 제품 등장 예상 시기, HBM 적용은 2030년대"
+   },
+   "points": [
+    "핵심인 산화물 트랜지스터는 삼성·SK하이닉스가 선두",
+    "시장조사업체 전망이며 회사 계획은 아님"
+   ],
+   "source": "카운터포인트리서치, 뉴스1",
+   "image": "photos/31665489.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/31665489/",
+   "photos": [
+    {
+     "image": "photos/37052613.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/37052613/"
+    },
+    {
+     "image": "photos/2105927.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/2105927/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "SK하이닉스 주가\n하루 만에 반등",
+   "stat": {
+    "value": "115만 7,000원",
+    "label": "29일 정규장 종가, 전날보다 2.03% 상승"
+   },
+   "points": [
+    "외국인은 3,362억 원 순매도",
+    "간밤 미국 필라델피아 반도체지수는 1.94% 하락"
+   ],
+   "source": "한국면세뉴스, 시세24, 서울신문",
+   "image": "photos/270549.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/270549/",
+   "photos": [
+    {
+     "image": "photos/17489151.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/17489151/"
+    },
+    {
+     "image": "photos/37730212.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/37730212/"
+    }
+   ]
+  }
+ ],
+ "caption": "새해 첫 분기, D램은 오르고 낸드는 내린다는 전망이 나왔습니다 💾\n\n1️⃣ 트렌드포스는 2027년 1분기 범용 D램 계약가격이 전 분기보다 3~8% 오르고, 낸드는 3~8% 내릴 것으로 봤습니다. 기업 간 계약가격이라 매장 가격과는 다를 수 있습니다.\n2️⃣ 카운터포인트리서치는 맞춤형 AI칩에 들어가는 HBM 수요가 2028년에 2024년의 35배가 될 것으로 전망했습니다.\n3️⃣ 같은 곳에서 메모리 셀까지 쌓는 3D D램이 2029년쯤 처음 나온다고 내다봤습니다. 핵심 기술은 삼성전자와 SK하이닉스가 앞서 있다는 평가입니다.\n4️⃣ SK하이닉스는 29일 115만 7,000원에 정규장을 마쳤습니다. 전날보다 2.03% 올랐습니다.\n\n1~3번은 시장조사업체의 전망으로, 실제와 다를 수 있습니다.\n\nSSD나 램 살 계획 있으세요?\n\n출처: 트렌드포스, 카운터포인트리서치, 글로벌이코노믹, AJP, 뉴스1, 한국면세뉴스, 시세24, 서울신문\n사진: Pexels (참고 이미지, 실제 제품이나 시설이 아닙니다)\n12월 30일 오전 7시 20분 기준. 투자 권유가 아닙니다.\n\n#SK하이닉스 #반도체 #HBM #D램 #SSD",
+ "sources": [
+  "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+  "https://www.g-enews.com/article/Economy/2026/12/202612291117012333139bf6e4b2_1",
+  "https://www.ajupress.com/view/20261229105918075",
+  "https://counterpointresearch.com/ko/insights/3d-dram-oxide-transistor-samsung-sk",
+  "https://www.news1.kr/industry/general-industry/6402108",
+  "https://www.kdfnews.com/news/articleView.html?idxno=192892",
+  "https://sise24.com/insight/2026-12-29-d076d5dd",
+  "https://www.seoul.co.kr/news/economy/2026/12/30/20261230500006"
+ ]
+}
