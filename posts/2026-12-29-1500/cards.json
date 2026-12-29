@@ -1,0 +1,135 @@
+{
+ "category": "전자제품 소식",
+ "date": "12월 29일 화요일",
+ "topic": "인텔 코어 울트라 9 4970K 영국 판매 목록 등장, 에이수스 CES 그래픽카드 예고 문구 수정, 아너 윈 H7 2026, 오포 패드 6 글로벌",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "인텔 차세대 CPU\n가격이 먼저 떴다",
+   "items": [
+    "코어 울트라 9 4970K, 영국 상점 목록",
+    "에이수스, 차세대 그래픽카드 문구 삭제",
+    "아너 게이밍 노트북 윈 H7 2026",
+    "오포 패드 6, 글로벌판은 칩이 다르다"
+   ],
+   "image": "photos/11559638.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/11559638/"
+  },
+  {
+   "type": "issue",
+   "title": "코어 울트라 9\n4970K 가격 등장",
+   "stat": {
+    "value": "557.99파운드",
+    "label": "영국 상점 표시가, 부가세 제외"
+   },
+   "points": [
+    "28코어, 캐시 144MB는 유출 정보",
+    "인텔이 확인한 가격이나 사양은 아님"
+   ],
+   "source": "Notebookcheck, Lowyat",
+   "image": "photos/38373297.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/38373297/",
+   "photos": [
+    {
+     "image": "photos/11559638.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/11559638/"
+    },
+    {
+     "image": "photos/1432673.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/1432673/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "CES에 새 GPU\n안 나올 수도",
+   "stat": {
+    "value": "1월 5일",
+    "label": "에이수스 ROG 신제품 행사"
+   },
+   "points": [
+    "예고문에서 '차세대 그래픽카드' 표현 삭제",
+    "AMD와 엔비디아는 차세대 일정 발표 전"
+   ],
+   "source": "Tom's Hardware",
+   "image": "photos/34552794.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/34552794/",
+   "photos": [
+    {
+     "image": "photos/33693785.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/33693785/"
+    },
+    {
+     "image": "photos/34552804.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/34552804/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "아너 게이밍 노트북\n윈 H7 2026",
+   "stat": {
+    "value": "12,999위안",
+    "label": "중국 정가, 출시 행사가 11,099위안"
+   },
+   "points": [
+    "RTX 5060, 코어 울트라 7 251HX, 메모리 16GB",
+    "16형 180Hz 화면, 국내 출시는 미확인"
+   ],
+   "source": "Notebookcheck",
+   "image": "photos/30459254.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/30459254/",
+   "photos": [
+    {
+     "image": "photos/14553715.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/14553715/"
+    },
+    {
+     "image": "photos/5904064.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/5904064/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "오포 패드 6 글로벌판\n칩과 화면이 다르다",
+   "stat": {
+    "value": "12.1형",
+    "label": "2800×1980, 120Hz 화면"
+   },
+   "points": [
+    "중국판은 상위 칩과 144Hz 화면",
+    "태국 예약 중, 가격과 국내 출시는 미확인"
+   ],
+   "source": "Notebookcheck",
+   "image": "photos/33342584.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/33342584/",
+   "photos": [
+    {
+     "image": "photos/3045245.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/3045245/"
+    }
+   ]
+  }
+ ],
+ "caption": "인텔 차세대 데스크톱 CPU의 가격이 영국 상점에 먼저 나타났습니다 💻\n\n1️⃣ 코어 울트라 9 4970K가 영국 상점에 부가세를 빼고 557.99파운드로 올라왔습니다. 28코어와 144MB 캐시도 유출 정보이며, 인텔은 아직 확인하지 않았습니다.\n2️⃣ 에이수스가 1월 5일 ROG 행사 예고문에서 '차세대 그래픽카드'라는 표현을 지웠습니다. CES에서 새 세대 GPU를 볼 가능성이 낮아졌다는 해석이 나옵니다.\n3️⃣ 아너가 중국에서 게이밍 노트북 윈 H7 2026을 내놨습니다. RTX 5060에 16형 180Hz 화면이고, 정가는 12,999위안입니다.\n4️⃣ 오포 패드 6 글로벌판은 12.1형 120Hz 화면입니다. 중국판보다 칩과 화면 사양이 낮으니 직구할 때 확인하세요.\n\n3번과 4번 모두 국내 출시는 확인되지 않았습니다.\n\n지금 PC를 맞춘다면 바로 사시겠어요, 기다리시겠어요?\n\n출처: Notebookcheck, Lowyat, Tom's Hardware\n사진: Pexels (참고 이미지, 실제 신제품이 아닙니다)\n12월 29일 낮 12시 20분 기준.\n\n#인텔 #그래픽카드 #노트북 #태블릿 #신제품",
+ "sources": [
+  "https://www.notebookcheck.net/Intel-Core-Ultra-9-4970K-BFC-appears-at-UK-retailer-for-43-more-than-Core-Ultra-9-285K.1489694.0.html",
+  "https://www.lowyat.net/2026/412300/intel-nova-lake-core-ultra-4970k-and-4870k-with-144mb-cache-gets-listed-by-uk-retailer/",
+  "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
+  "https://www.notebookcheck.net/New-premium-gaming-laptop-launches-with-16-GB-RAM-1-TB-SSD-RTX-5060-GPU-and-180-Hz-display.1489658.0.html",
+  "https://www.notebookcheck.net/Oppo-Pad-6-goes-global-with-120-Hz-display-10-050-mAh-battery-and-weaker-chip-than-Chinese-model.1489688.0.html"
+ ]
+}

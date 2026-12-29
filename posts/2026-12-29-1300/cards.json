@@ -1,0 +1,101 @@
+{
+ "category": "전자제품 소식",
+ "date": "12월 29일 화요일",
+ "topic": "삼성 2억 화소 ISOCELL HPU 센서 공개, 갤럭시 S27 울트라 2월 공개설과 색상 유출, 낫싱 폰 4c 인도 출시",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "거의 1인치\n2억 화소 센서",
+   "items": [
+    "삼성 ISOCELL HPU, 양산 시작",
+    "갤럭시 S27 2월 공개설, 색상 5가지",
+    "낫싱 폰 4c, 인도 23,999루피"
+   ],
+   "image": "photos/16690145.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/16690145/"
+  },
+  {
+   "type": "issue",
+   "title": "삼성 새 카메라 센서\nISOCELL HPU",
+   "stat": {
+    "value": "1/1.1인치",
+    "label": "2억 화소, 픽셀 크기 0.7㎛"
+   },
+   "points": [
+    "HPC 센서보다 빛 감도 36% 향상 (회사 발표)",
+    "갤럭시 S27 울트라에는 다른 센서가 들어갈 전망"
+   ],
+   "source": "Notebookcheck, Android Headlines",
+   "image": "photos/32932367.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/32932367/",
+   "photos": [
+    {
+     "image": "photos/16690145.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/16690145/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "갤럭시 S27\n2월에 공개될까",
+   "stat": {
+    "value": "2월",
+    "label": "1월 공개설과 다른 유출 정보"
+   },
+   "points": [
+    "울트라 색상은 블루, 블랙, 크림, 핑크, 라즈베리 계열",
+    "유출가 에번 블래스 주장, 삼성은 발표 전"
+   ],
+   "source": "Notebookcheck",
+   "image": "photos/30466750.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/30466750/",
+   "photos": [
+    {
+     "image": "photos/30466736.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/30466736/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "낫싱 보급형 폰 4c\n인도에 출시",
+   "stat": {
+    "value": "23,999루피",
+    "label": "인도 출시가, 4GB+128GB"
+   },
+   "points": [
+    "6.67형 120Hz 화면, 배터리 5,200mAh",
+    "1월 8일 인도 판매 시작, 국내 출시는 미확인"
+   ],
+   "source": "FoneArena, India TV",
+   "image": "photos/36768423.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/36768423/",
+   "photos": [
+    {
+     "image": "photos/36768423.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/36768423/"
+    },
+    {
+     "image": "photos/32932367.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/32932367/"
+    }
+   ]
+  }
+ ],
+ "caption": "삼성전자가 1인치에 가까운 2억 화소 스마트폰 카메라 센서를 공개했습니다 📸\n\n1️⃣ ISOCELL HPU는 1/1.1인치 크기에 0.7㎛ 픽셀을 담았습니다. 기존 HPC보다 빛 감도가 36% 좋아졌다는 것은 회사 발표 기준입니다. 이미 양산 중이지만 갤럭시 S27 울트라에는 다른 센서가 들어갈 것으로 알려졌습니다.\n2️⃣ 유출가 에번 블래스는 갤럭시 S27이 2월에 공개된다고 주장했습니다. 울트라 색상은 아쿠아 블루, 블루 블랙, 크림, 핑크 바닐라, 라즈베리 다섯 가지라고 합니다. 삼성전자가 확인한 내용은 아닙니다.\n3️⃣ 낫싱 폰 4c가 인도에서 23,999루피에 나왔습니다. 1월 8일부터 판매합니다. 국내 출시는 확인되지 않았습니다.\n\nS27 울트라 색상, 어떤 게 가장 끌리세요?\n\n출처: Notebookcheck, Android Headlines, FoneArena, India TV\n사진: Pexels (참고 이미지, 실제 신제품이 아닙니다)\n12월 29일 낮 12시 20분 기준.\n\n#갤럭시S27 #스마트폰 #카메라 #낫싱폰 #신제품",
+ "sources": [
+  "https://www.notebookcheck.net/Samsung-unveils-near-1-inch-200-megapixel-camera-sensor-but-not-for-the-Galaxy-S27-Ultra.1489734.0.html",
+  "https://www.androidheadlines.com/2026/12/samsung-isocell-hpu-200mp-camera-sensor.html",
+  "https://www.notebookcheck.net/Samsung-Galaxy-S27-Ultra-Unpacked-launch-window-and-final-colors-leak.1489714.0.html",
+  "https://www.fonearena.com/blog/499412/nothing-phone-4c-price-india-specifications.html",
+  "https://www.indiatvnews.com/technology/news/nothing-phone-4c-launched-in-india-at-rs-23-999-with-5200mah-battery-2026-12-28-1063054"
+ ]
+}
