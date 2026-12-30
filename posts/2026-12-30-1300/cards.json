@@ -1,0 +1,108 @@
+{
+ "category": "전자제품 소식",
+ "date": "12월 30일 수요일",
+ "topic": "삼성 2027년형 오디세이 게이밍 모니터 6종, AOC 710Hz 트리플 모드 모니터, 에이수스·에이서·MSI 재고 급증",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "최대 720Hz\n새 오디세이 6종",
+   "items": [
+    "삼성 2027년형 게이밍 모니터 공개",
+    "AOC도 27형 710Hz 모니터",
+    "PC 업체 재고, 1년 새 약 140% 증가"
+   ],
+   "image": "photos/27559482.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/27559482/"
+  },
+  {
+   "type": "issue",
+   "title": "삼성 오디세이\n2027년형 6종",
+   "stat": {
+    "value": "최대 720Hz",
+    "label": "49형 OLED G9, 해상도를 낮췄을 때"
+   },
+   "points": [
+    "49형 듀얼 QHD에서는 360Hz로 작동",
+    "42형 커브드 OLED G7과 57형 네오 G9도 공개",
+    "1월 4일 CES 행사에서 전시, 가격은 미확인"
+   ],
+   "source": "뉴스핌, ZDNet 코리아",
+   "image": "photos/20648391.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/20648391/",
+   "photos": [
+    {
+     "image": "photos/20648390.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/20648390/"
+    },
+    {
+     "image": "photos/27559523.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/27559523/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "AOC 27형 모니터\n모드 세 가지",
+   "stat": {
+    "value": "710Hz",
+    "label": "720p 해상도로 낮췄을 때 최대"
+   },
+   "points": [
+    "1440p는 360Hz, 1080p는 480Hz",
+    "중국에 먼저 등록, 가격과 국내 출시는 미확인"
+   ],
+   "source": "Notebookcheck",
+   "image": "photos/7858742.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/7858742/",
+   "photos": [
+    {
+     "image": "photos/28228011.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/28228011/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "PC 업체 재고가\n크게 늘었다",
+   "stat": {
+    "value": "6,454억 대만달러",
+    "label": "에이수스·에이서·MSI 합산, 9월 말 기준"
+   },
+   "points": [
+    "1년 전보다 약 140% 증가",
+    "메모리값 상승과 PC 수요 감소가 원인으로 꼽힘",
+    "에이수스는 AI 서버용 부품 재고도 포함"
+   ],
+   "source": "트렌드포스, Notebookcheck",
+   "image": "photos/5156696.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/5156696/",
+   "photos": [
+    {
+     "image": "photos/34221998.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/34221998/"
+    },
+    {
+     "image": "photos/6169020.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/6169020/"
+    }
+   ]
+  }
+ ],
+ "caption": "삼성전자가 2027년형 오디세이 게이밍 모니터 6종을 공개했습니다 🎮\n\n1️⃣ 49형 오디세이 OLED G9은 듀얼 QHD에서 360Hz, 해상도를 낮추면 최대 720Hz까지 올라갑니다. 32형 OLED G8은 4K 360Hz, QHD 520Hz, FHD 680Hz 중에서 고를 수 있습니다. 1월 4일(현지시간) 라스베이거스 행사에서 전시되고, 가격과 출시일은 아직 나오지 않았습니다.\n2️⃣ AOC의 27형 모니터는 1440p 360Hz, 1080p 480Hz, 720p 710Hz를 오갑니다. 중국에 먼저 올라왔고 국내 출시는 확인되지 않았습니다.\n3️⃣ 에이수스, 에이서, MSI의 재고가 9월 말 기준 6,454억 대만달러로 1년 새 약 140% 늘었습니다. 메모리값이 오르고 PC 수요가 줄어든 영향으로 꼽힙니다. 에이수스는 AI 서버용 부품을 미리 사 둔 것도 이유로 들었습니다.\n\n주사율과 해상도, 하나만 고른다면 어느 쪽인가요?\n\n출처: 뉴스핌, ZDNet 코리아, Notebookcheck, 트렌드포스\n사진: Pexels (참고 이미지, 실제 신제품이 아닙니다)\n12월 30일 낮 12시 10분 기준.\n\n#오디세이 #게이밍모니터 #모니터추천 #컴퓨터 #신제품",
+ "sources": [
+  "https://www.newspim.com/news/view/20261230000136",
+  "https://zdnet.co.kr/view/?no=20261230083420",
+  "https://www.notebookcheck.net/AOC-takes-on-Philips-with-its-own-710Hz-triple-mode-gaming-monitor.1490891.0.html",
+  "https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/",
+  "https://www.notebookcheck.net/Nobody-wants-overpriced-PCs-Asus-Acer-and-MSI-are-sitting-on-19-5-billion-in-inventory.1490371.0.html"
+ ]
+}
