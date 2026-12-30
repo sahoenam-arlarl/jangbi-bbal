@@ -28,4 +28,9 @@ try:
     print("발행 한도:", call(base, f"{uid}/content_publishing_limit"))
 except ApiError as e:
     sys.exit(f"@{USERNAME} 계정은 찾았지만 발행 권한을 확인하지 못했습니다.\n{e}")
+try:  # 발행 오류 뒤에 실제로 올라갔는지 볼 때 쓴다
+    for m in call(base, f"{uid}/media?fields=caption,permalink,timestamp,media_type&limit=5").get("data", []):
+        print("최근 게시물:", m.get("timestamp"), m.get("media_type"), m.get("permalink"), m.get("caption", "")[:40].replace("\n", " "))
+except ApiError as e:
+    print("최근 게시물을 확인하지 못했습니다:", e)
 print(f"성공: @{USERNAME} 에 연결되었습니다.")
