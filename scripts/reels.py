@@ -78,14 +78,27 @@ def container(base, uid, url, caption):
     raise last
 
 
-def instagram(folder, url, caption):
-    base, uid = find_account()
+def already_reel(folder, base, uid, caption):
     recent = call(base, f"{uid}/media?fields=id,caption,permalink,media_product_type&limit=20").get("data", [])
     same = next((m for m in recent if m.get("media_product_type") == "REELS" and m.get("caption", "").strip() == caption), None)
     if same:
-        return save(folder, instagram={"id": same["id"], "permalink": same.get("permalink", "")})
+        save(folder, instagram={"id": same["id"], "permalink": same.get("permalink", "")})
+    return bool(same)
+
+
+def instagram(folder, url, caption):
+    base, uid = find_account()
+    if already_reel(folder, base, uid, caption):
+        return
     ready = container(base, uid, url, caption)
-    posted = {"id": call(base, f"{uid}/media_publish", creation_id=ready)["id"]}  # 중복을 막기 위해 이 요청은 다시 보내지 않는다
+    try:
+        posted = {"id": call(base, f"{uid}/media_publish", creation_id=ready)["id"]}  # 중복을 막기 위해 이 요청은 다시 보내지 않는다
+    except ApiError as e:  # 오류를 돌려주고도 실제로는 올라간 적이 있다
+        print("릴스 발행 요청에 오류가 왔습니다. 실제로 올라갔는지 확인합니다:", e, flush=True)
+        time.sleep(30)
+        if already_reel(folder, base, uid, caption):
+            return
+        raise
     save(folder, instagram=posted)
     try:
         posted["permalink"] = call(base, f"{posted['id']}?fields=permalink")["permalink"]

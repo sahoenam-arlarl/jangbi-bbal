@@ -3,6 +3,8 @@ import sys
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
+from pathlib import Path
+
 from ig import FB, TOKEN, USERNAME, ApiError, call, find_account
 
 KST = timezone(timedelta(hours=9))
@@ -29,8 +31,9 @@ try:
 except ApiError as e:
     sys.exit(f"@{USERNAME} 계정은 찾았지만 발행 권한을 확인하지 못했습니다.\n{e}")
 try:  # 발행 오류 뒤에 실제로 올라갔는지 볼 때 쓴다
-    for m in call(base, f"{uid}/media?fields=caption,permalink,timestamp,media_type&limit=5").get("data", []):
-        print("최근 게시물:", m.get("timestamp"), m.get("media_type"), m.get("permalink"), m.get("caption", "")[:40].replace("\n", " "))
+    for m in call(base, f"{uid}/media?fields=id,caption,permalink,timestamp,media_type&limit=5").get("data", []):
+        same = [f.parent.name for f in Path("posts").glob("*/caption.txt") if f.read_text(encoding="utf-8").strip() == m.get("caption", "").strip()]
+        print("최근 게시물:", m["id"], same, m.get("timestamp"), m.get("media_type"), m.get("permalink"), m.get("caption", "")[:40].replace("\n", " "))
 except ApiError as e:
     print("최근 게시물을 확인하지 못했습니다:", e)
 print(f"성공: @{USERNAME} 에 연결되었습니다.")

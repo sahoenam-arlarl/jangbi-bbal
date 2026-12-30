@@ -89,7 +89,14 @@ def publish(folder, at, base, uid):
         print(f"{folder}: 준비를 마쳤습니다. {int(wait // 60)}분 뒤 발행합니다.", flush=True)
         time.sleep(wait)
     done = folder / "posted.json"
-    posted = {"id": call(base, f"{uid}/media_publish", creation_id=parent)["id"]}  # 중복을 막기 위해 이 요청은 다시 보내지 않는다
+    try:
+        posted = {"id": call(base, f"{uid}/media_publish", creation_id=parent)["id"]}  # 중복을 막기 위해 이 요청은 다시 보내지 않는다
+    except ApiError as e:  # 오류를 돌려주고도 실제로는 올라간 적이 있다 (2026-12-30 13시)
+        print("발행 요청에 오류가 왔습니다. 실제로 올라갔는지 확인합니다:", e, flush=True)
+        time.sleep(30)
+        if already_posted(folder, base, uid, caption):
+            return
+        raise
     done.write_text(json.dumps(posted))
     try:
         posted["permalink"] = call(base, f"{posted['id']}?fields=permalink")["permalink"]
