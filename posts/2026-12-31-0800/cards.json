@@ -1,0 +1,112 @@
+{
+ "category": "SK하이닉스 소식",
+ "date": "12월 31일 목요일",
+ "topic": "SK하이닉스 ASML DUV 노광장비 9조 3,135억 원 구매 공시, 용인 2기 팹 부대시설과 변전소 공사 계약, 2026년 마지막 거래일 종가",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "반도체 장비에\n9조 원 더 쓴다",
+   "items": [
+    "ASML 노광장비 9조 3,135억 원 계약",
+    "용인 2기 팹 변전소 공사 맡겼다",
+    "올해 주가 72.7% 상승 마감"
+   ],
+   "image": "photos/7254467.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/7254467/"
+  },
+  {
+   "type": "issue",
+   "title": "ASML 장비를\n또 대량 주문",
+   "stat": {
+    "value": "9조 3,135억 원",
+    "label": "DUV 노광장비 구매액, 30일 공시"
+   },
+   "points": [
+    "2028년 말까지 2년에 걸쳐 차례로 도입",
+    "3월 EUV 계약까지 더하면 올해 약 21조 원"
+   ],
+   "source": "SK하이닉스 공시, 블로터",
+   "image": "photos/37052613.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/37052613/",
+   "photos": [
+    {
+     "image": "photos/7254467.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/7254467/"
+    },
+    {
+     "image": "photos/2105927.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/2105927/"
+    },
+    {
+     "image": "photos/31665489.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/31665489/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "용인 2기 팹\n전력 시설 짓는다",
+   "stat": {
+    "value": "3,213억 원",
+    "label": "동부건설이 따낸 공사 금액"
+   },
+   "points": [
+    "생산 부대시설과 345kV 변전소를 함께 건설",
+    "공사 기간은 약 52개월"
+   ],
+   "source": "디지털데일리",
+   "image": "photos/15532135.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/15532135/",
+   "photos": [
+    {
+     "image": "photos/9252116.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/9252116/"
+    },
+    {
+     "image": "photos/33488902.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/33488902/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "2026년 마지막 날\nSK하이닉스 주가",
+   "stat": {
+    "value": "112만 4,000원",
+    "label": "30일 종가, 전날보다 2.85% 하락"
+   },
+   "points": [
+    "지난해 말 65만 1,000원보다 72.7% 상승",
+    "6월 22일 종가 최고치 291만 9,000원보다는 61.5% 낮음"
+   ],
+   "source": "파이낸셜뉴스, 한국면세뉴스",
+   "image": "photos/11266071.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/11266071/",
+   "photos": [
+    {
+     "image": "photos/26179867.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/26179867/"
+    }
+   ]
+  }
+ ],
+ "caption": "SK하이닉스가 네덜란드 ASML에서 9조 원이 넘는 노광장비를 사기로 했습니다 🏭\n\n1️⃣ 30일 공시한 금액은 9조 3,135억 원입니다. 노광장비는 빛으로 웨이퍼에 회로를 그리는 장비입니다. 이번에는 DUV(심자외선) 장비이고 2028년 말까지 나눠 들여옵니다. 환율과 협의에 따라 금액과 일정이 바뀔 수 있습니다.\n2️⃣ 동부건설이 용인 반도체 클러스터 2기 팹의 생산 부대시설과 345kV 변전소 공사를 3,213억 원에 맡았습니다.\n3️⃣ SK하이닉스는 올해 마지막 거래일인 30일 112만 4,000원에 마감했습니다. 1년 전보다 72.7% 올랐지만 6월 최고치보다는 61.5% 낮습니다.\n\n올해 반도체 소식 중 가장 기억에 남는 건 무엇인가요?\n\n출처: SK하이닉스 공시(SEC), 블로터, 아시아투데이, 디지털데일리, 파이낸셜뉴스, 한국면세뉴스\n사진: Pexels (참고 이미지, 실제 장비나 시설이 아닙니다)\n12월 31일 오전 7시 20분 기준. 투자 권유가 아닙니다.\n\n#SK하이닉스 #ASML #반도체 #HBM #IT뉴스",
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm",
+  "https://www.bloter.net/news/articleView.html?idxno=682870",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261230010012122",
+  "https://www.ddaily.co.kr/page/view/2026123014293012119",
+  "https://www.fnnews.com/news/202612301554195321",
+  "https://www.kdfnews.com/news/articleView.html?idxno=192958"
+ ]
+}
