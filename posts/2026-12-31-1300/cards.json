@@ -1,0 +1,121 @@
+{
+ "category": "전자제품 소식",
+ "date": "12월 31일 목요일",
+ "topic": "아이폰 듀오 142만 번 접기 시험, 무어스레드 96GB 그래픽카드 MTT S180, 갤럭시 S27 2월 17일 공개설, TCL 탭 A1 넥스트페이퍼 국내 출시",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "아이폰 듀오\n142만 번 접었다",
+   "items": [
+    "아직 작동하지만 힌지는 마모",
+    "메모리 96GB 중국 그래픽카드",
+    "갤럭시 S27, 2월 17일 공개설",
+    "TCL 종이 느낌 태블릿 국내 출시"
+   ],
+   "image": "photos/40476986.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/40476986/"
+  },
+  {
+   "type": "issue",
+   "title": "접고 또 접어도\n켜지는 아이폰 듀오",
+   "stat": {
+    "value": "142만 5,136번",
+    "label": "CNET 내구성 시험, 아직 작동 중"
+   },
+   "points": [
+    "125만 번쯤부터 접을 때 큰 삐걱 소리",
+    "넓게 펼친 각도에서 버티는 힘이 약해짐"
+   ],
+   "source": "CNET 시험, Notebookcheck",
+   "image": "photos/40476990.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/40476990/",
+   "photos": [
+    {
+     "image": "photos/40476986.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/40476986/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "메모리만 96GB\n중국 그래픽카드",
+   "stat": {
+    "value": "96GB",
+    "label": "무어스레드 MTT S180"
+   },
+   "points": [
+    "RTX 5090의 약 3배 용량",
+    "게임 성능 수치와 가격, 출시일은 미공개"
+   ],
+   "source": "Notebookcheck, Tech Insider",
+   "image": "photos/35569902.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/35569902/",
+   "photos": [
+    {
+     "image": "photos/34590948.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/34590948/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "갤럭시 S27 공개\n날짜 유출",
+   "stat": {
+    "value": "2월 17일",
+    "label": "언팩 날짜 유출, 삼성은 발표 전"
+   },
+   "points": [
+    "S27 프로가 더해져 4종이라는 주장도 나옴",
+    "유출자의 신뢰도에는 의문이 있음"
+   ],
+   "source": "Android Authority, Notebookcheck",
+   "image": "photos/30466731.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/30466731/",
+   "photos": [
+    {
+     "image": "photos/30466750.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/30466750/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "종이처럼 보는\nTCL 탭 A1 넥스트페이퍼",
+   "stat": {
+    "value": "11형 426g",
+    "label": "31일 국내 공식 출시 발표"
+   },
+   "points": [
+    "화면 주사율 최대 90Hz, 배터리 8,000mAh",
+    "메모리 6GB, 저장 128GB, 가격은 미확인"
+   ],
+   "source": "보드나라",
+   "image": "photos/3060654.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/3060654/",
+   "photos": [
+    {
+     "image": "photos/3721347.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/3721347/"
+    }
+   ]
+  }
+ ],
+ "caption": "아이폰 듀오가 접기 시험에서 142만 번을 넘기고도 작동하고 있습니다 📱\n\n1️⃣ CNET 시험에서 1,425,136번을 접었습니다. 하루 100번씩 접으면 39년쯤 걸리는 횟수입니다. 다만 힌지는 꽤 닳았고, 먼지와 얼음을 더한 다른 시험에서는 7만 5천 번에 고장 났습니다.\n2️⃣ 중국 무어스레드가 메모리 96GB를 얹은 그래픽카드 MTT S180을 공개했습니다. 게임 성능은 아직 공개되지 않아 지켜봐야 합니다. 중국 밖 판매 여부도 알려지지 않았습니다.\n3️⃣ 갤럭시 S27이 2월 17일에 공개된다는 유출이 나왔습니다. 삼성전자가 확인한 날짜는 아닙니다.\n4️⃣ TCL이 11형 태블릿 탭 A1 넥스트페이퍼를 국내에 출시한다고 31일 발표했습니다. 가격은 기사에 나오지 않아 판매처에서 확인하세요.\n\n폴더블폰, 내구성 때문에 망설인 적 있으세요?\n\n출처: Notebookcheck, Tech Insider, Android Authority, 보드나라\n사진: Pexels (참고 이미지)\n12월 31일 낮 12시 10분 기준.\n\n#아이폰듀오 #폴더블폰 #그래픽카드 #갤럭시S27 #태블릿",
+ "sources": [
+  "https://www.notebookcheck.net/Apple-iPhone-Duo-crosses-1-425-million-folds-as-testing-rig-snaps-another-wire.1492366.0.html",
+  "https://www.notebookcheck.net/China-unveils-gaming-GPU-with-96-GB-of-VRAM-impressive-but-there-s-a-catch.1491903.0.html",
+  "https://tech-insider.org/moore-threads-mtt-s180-96gb-gpu-no-price-no-benchmarks/",
+  "https://www.androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964/",
+  "https://www.notebookcheck.net/Galaxy-Unpacked-date-possibly-leaked-ahead-of-official-announcement.1492336.0.html",
+  "https://www.bodnara.co.kr/bbs/article.html?num=216041"
+ ]
+}
