@@ -1,0 +1,143 @@
+{
+ "category": "삼성·SK하이닉스 소식",
+ "date": "1월 2일 토요일",
+ "topic": "2026년 반도체 수출 5,342억 달러, 삼성전자·SK하이닉스 중국 공장 장비 허가 갱신 없이 만료, SK하이닉스 CES 2027 HBF 구조 모형 전시, 삼성전자 DX 노조 서초사옥 집회",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "반도체 수출\n1년 새 3배",
+   "items": [
+    "작년 5,342억 달러, 비중 44.8%",
+    "중국 공장 장비 허가, 갱신 없이 만료",
+    "SK하이닉스, CES서 HBF 모형 전시",
+    "삼성전자 DX 노조, 오늘 집회 예고"
+   ],
+   "image": "photos/17737858.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/17737858/"
+  },
+  {
+   "type": "issue",
+   "title": "작년 반도체 수출\n1년 전의 3배",
+   "stat": {
+    "value": "5,342억 달러",
+    "label": "전체 수출의 44.8%, 잠정치"
+   },
+   "points": [
+    "12월은 744억 5천만 달러, 258.5% 증가",
+    "AI 수요로 메모리 가격이 오른 영향"
+   ],
+   "source": "산업통상부, 뉴스클레임",
+   "image": "photos/39808538.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/39808538/",
+   "photos": [
+    {
+     "image": "photos/17737858.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/17737858/"
+    },
+    {
+     "image": "photos/38726115.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/38726115/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "삼성·SK 중국 공장\n장비 허가 끝났다",
+   "stat": {
+    "value": "12월 31일",
+    "label": "미국 연간 허가 만료, 갱신 소식 없음"
+   },
+   "points": [
+    "앞으로는 장비를 들일 때마다 승인 필요",
+    "두 회사는 미국 상무부와 협의 중"
+   ],
+   "source": "매일일보, 아이뉴스24",
+   "image": "photos/29403950.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/29403950/",
+   "photos": [
+    {
+     "image": "photos/5118462.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/5118462/"
+    },
+    {
+     "image": "photos/28678710.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/28678710/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "SK하이닉스\nHBF 모형 보여준다",
+   "stat": {
+    "value": "1월 6~9일",
+    "label": "CES 2027, 고객 전용 전시관"
+   },
+   "points": [
+    "HBF는 낸드를 쌓아 만드는 AI용 메모리",
+    "HBM4E와 서버 여러 대가 나눠 쓰는 메모리도 전시"
+   ],
+   "source": "SK하이닉스 발표, 비즈트리뷴",
+   "image": "photos/37730212.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/37730212/",
+   "photos": [
+    {
+     "image": "photos/39808538.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/39808538/"
+    },
+    {
+     "image": "photos/3909429.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/3909429/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "삼성전자 DX 노조\n오늘 서초사옥 집회",
+   "stat": {
+    "value": "오후 1시",
+    "label": "노조가 예고한 시작 시각"
+   },
+   "points": [
+    "스마트폰·가전 부문 성과급 격차 해소 요구",
+    "4일엔 CES가 열리는 라스베이거스로 출국 예정"
+   ],
+   "source": "시사저널e",
+   "image": "photos/hq.jpg",
+   "credit": "Oskar Alexanderson 2009, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Samsung_headquarters.jpg",
+   "photos": [
+    {
+     "image": "photos/3909429.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/3909429/"
+    },
+    {
+     "image": "photos/6950183.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/6950183/"
+    }
+   ],
+   "focus": "50% 30%"
+  }
+ ],
+ "caption": "작년 우리나라 반도체 수출이 5,342억 달러로 1년 전의 3배를 넘었습니다 🚢\n\n1️⃣ 산업통상부가 1일 발표한 잠정치입니다. 전체 수출에서 반도체가 차지하는 비중은 24.4%에서 44.8%로 올랐습니다.\n2️⃣ 삼성전자와 SK하이닉스 중국 공장의 미국 장비 반입 허가가 새 승인 없이 12월 31일(현지시간) 끝났습니다. 1일 오후까지 갱신 소식은 없었습니다. 이미 설치된 장비는 계속 쓸 수 있습니다.\n3️⃣ SK하이닉스는 CES 2027에서 샌디스크와 함께 개발하는 HBF의 구조 모형을 보여줍니다. 전시관은 고객사만 들어갈 수 있습니다.\n4️⃣ 삼성전자 DX 부문 동행노조가 오늘 오후 서초사옥 앞 집회를 예고했습니다. 반도체 부문과의 성과급 격차를 문제 삼고 있습니다. 기사에 회사의 공식 입장은 없었습니다.\n\n올해도 반도체 수출이 계속 늘어날까요?\n\n출처: 산업통상부, 뉴스클레임, 매일일보, 아이뉴스24, 비즈트리뷴, 시사저널e, 디지털데일리\n사진: Pexels (참고 이미지), 삼성전자 서초사옥 Oskar Alexanderson 2009 CC BY-SA 2.0\n1월 2일 오전 6시 20분 기준. 투자 권유가 아닙니다.\n\n#삼성전자 #SK하이닉스 #반도체 #반도체수출 #CES2027",
+ "sources": [
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089618",
+  "https://www.famtimes.co.kr/news/articleView.html?idxno=708149",
+  "https://www.m-i.kr/news/articleView.html?idxno=2037530",
+  "https://www.inews24.com/view/9994181",
+  "https://www.biztribune.co.kr/news/articleView.html?idxno=365445",
+  "https://www.sisajournal-e.com/news/articleView.html?idxno=426144",
+  "https://ddaily.co.kr/page/view/2026123114112640300"
+ ]
+}
