@@ -104,7 +104,7 @@ def chime():
 
 
 SOUNDS = {f.__name__: f for f in (whoosh, swish, riser, impact, pop, tick, shutter, ding, chime)}
-ROOTS = {"삼성전자 소식": 50, "SK하이닉스 소식": 52, "장비 리뷰": 53}  # 종류마다 배경음의 높이를 다르게
+ROOTS = {"삼성전자 소식": 50, "SK하이닉스 소식": 52, "삼성·SK하이닉스 소식": 50, "장비 리뷰": 53}  # 종류마다 배경음의 높이를 다르게
 
 
 def note(n):
