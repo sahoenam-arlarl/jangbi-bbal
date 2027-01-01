@@ -1,0 +1,122 @@
+{
+ "category": "전자제품 소식",
+ "date": "1월 1일 금요일",
+ "topic": "PS6용 추정 AMD 칩 이름 드라이버에서 발견, 왓츠앱 구버전 iOS 아이폰 차단, 레노버 80GB 초소형 PC AI 호스트 P7, 비보 X500 프로 맥스 DXOMARK 170점",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "PS6 칩 이름\n벌써 나왔나",
+   "items": [
+    "AMD 드라이버에서 단서 발견 주장",
+    "구버전 아이폰, 왓츠앱 막힌다",
+    "손바닥만 한 80GB 레노버 PC",
+    "비보 X500 프로 맥스 카메라 170점"
+   ],
+   "image": "photos/32713615.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/32713615/"
+  },
+  {
+   "type": "issue",
+   "title": "PS6용 칩일까\n드라이버 속 새 이름",
+   "stat": {
+    "value": "2종",
+    "label": "거치형·휴대용 게임기용으로 추정"
+   },
+   "points": [
+    "AMD 차세대 그래픽 드라이버에서 나왔다는 주장",
+    "소니 미확인, 출시는 2028년 이후로 밀릴 수도"
+   ],
+   "source": "Notebookcheck, Overclocking.com",
+   "image": "photos/14824330.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/14824330/",
+   "photos": [
+    {
+     "image": "photos/32967534.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/32967534/"
+    },
+    {
+     "image": "photos/13189272.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/13189272/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "iOS 안 올리면\n왓츠앱 못 쓴다",
+   "stat": {
+    "value": "1월부터",
+    "label": "보안에 취약한 iOS 버전 차단"
+   },
+   "points": [
+    "앱이 아니라 iOS를 업데이트해야 해결",
+    "차단 날짜와 대상 버전 목록은 미공개"
+   ],
+   "source": "Notebookcheck, tech-ish",
+   "image": "photos/4132538.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/4132538/",
+   "photos": [
+    {
+     "image": "photos/7568292.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/7568292/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "손바닥만 한 PC에\n메모리 80GB",
+   "stat": {
+    "value": "1만 9,999위안",
+    "label": "레노버 AI 호스트 P7 중국 가격"
+   },
+   "points": [
+    "약 320g, 기기 안에서 AI를 돌리는 용도",
+    "중국에서만 판매, 국내 출시 미확인"
+   ],
+   "source": "Notebookcheck, GeekRadar",
+   "image": "photos/36065601.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/36065601/",
+   "photos": [
+    {
+     "image": "photos/32755751.jpg",
+     "credit": "참고 이미지, Pexels",
+     "photo_page": "https://www.pexels.com/photo/32755751/"
+    }
+   ]
+  },
+  {
+   "type": "issue",
+   "title": "비보 X500 프로 맥스\n카메라 공동 5위",
+   "stat": {
+    "value": "170점",
+    "label": "DXOMARK 스마트폰 카메라 평가"
+   },
+   "points": [
+    "오포 파인드 X10 프로 맥스를 1점 차로 앞섬",
+    "영상은 호평, 망원은 상위권 폰보다 약함"
+   ],
+   "source": "Notebookcheck, KLGadgetGuy",
+   "image": "photos/32932367.jpg",
+   "credit": "참고 이미지, Pexels",
+   "photo_page": "https://www.pexels.com/photo/32932367/",
+   "photos": []
+  }
+ ],
+ "caption": "플레이스테이션 6에 들어갈 칩으로 보이는 이름이 AMD 드라이버에서 나왔다는 주장입니다 🎮\n\n1️⃣ 해외 커뮤니티 이용자가 찾았다는 내용입니다. 거치형과 휴대용 게임기에 하나씩 들어갈 칩으로 추정되지만, 정말 PS6용인지는 확인되지 않았습니다.\n2️⃣ 왓츠앱이 1월부터 보안에 취약한 iOS를 쓰는 아이폰에서 작동을 멈춥니다. 설정 > 일반 > 소프트웨어 업데이트에서 최신 버전으로 올리세요. 대화는 미리 백업하고, 앱은 지우지 마세요.\n3️⃣ 레노버가 중국에서 메모리 80GB짜리 초소형 PC를 팔기 시작했습니다. 메모리는 본체용 32GB와 AI 칩용 48GB로 나뉩니다.\n4️⃣ 비보 X500 프로 맥스가 DXOMARK 카메라 평가에서 170점을 받았습니다. 국내 출시는 미확인입니다.\n\nPS6가 나오면 바로 사실 건가요, 기다리실 건가요?\n\n출처: Notebookcheck, Overclocking.com, tech-ish, GeekRadar, KLGadgetGuy\n사진: Pexels (참고 이미지)\n1월 1일 낮 12시 10분 기준.\n\n#PS6 #플레이스테이션 #아이폰 #미니PC #스마트폰카메라",
+ "sources": [
+  "https://www.notebookcheck.net/PS6-console-and-handheld-AMD-chips-possibly-spotted-hinting-at-earlier-release-date.1492285.0.html",
+  "https://en.overclocking.com/ps6-and-handheld-console-future-amd-chips-spotted-in-drivers/",
+  "https://www.notebookcheck.net/WhatsApp-to-block-iPhones-on-outdated-iOS-How-to-check-yours.1492753.0.html",
+  "https://tech-ish.com/2026/12/25/iphone-lose-whatsapp-january-2027/",
+  "https://www.notebookcheck.net/Palm-sized-Lenovo-mini-PC-with-80-GB-of-RAM-and-a-dedicated-AI-chip-is-now-available.1492205.0.html",
+  "https://geekradar.co/article/lenovo-ai-host-p7-split-memory-retail",
+  "https://www.notebookcheck.net/Vivo-X500-Pro-Max-beats-the-Oppo-Find-X10-Pro-Max-s-Hasselblad-camera-in-DxOMark-testing.1492762.0.html",
+  "https://klgadgetguy.com/vivo-x500-pro-max-scores-170-dxomark-camera-test/"
+ ]
+}
